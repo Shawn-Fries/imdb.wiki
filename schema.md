@@ -1,5 +1,5 @@
 ## `movies`
-```
+
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
@@ -49,7 +49,7 @@
 + `belongs_to user`
 + `belongs_to movie`
 
-## users
+## `users`
 
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
