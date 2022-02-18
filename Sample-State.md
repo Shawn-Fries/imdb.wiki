@@ -1,3 +1,4 @@
+```js
 {
   entities: {
     reviews: {
@@ -67,3 +68,4 @@
   },
   session: { currentUserId: 1 }
 }
+```
