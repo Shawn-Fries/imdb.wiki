@@ -1,16 +1,16 @@
-* /
-    * Main page
-* /login
-    * SessionForm
-* /signup
-    * SessionForm
-* /movies/:movieId
-    * MovieIndex
-        * MovieReview
-        * MovieRating
-* /movies/reviews/new
-    * ReviewForm
-* /movies/reviews/:reviewId
-    * ReviewForm
-* /showtimes/:userId
-    * ShowtimeUser
+* ```/```
+    * ```Main page```
+* ```/login```
+    * ```SessionForm```
+* ```/signup```
+    * ```SessionForm```
+* ```/movies/:movieId```
+    * ```MovieIndex```
+        * ```MovieReview```
+        * ```MovieRating```
+* ```/movies/reviews/new```
+    * ```ReviewForm```
+* ```/movies/reviews/:reviewId```
+    * ```ReviewForm```
+* ```/showtimes/:userId```
+    * ```ShowtimeUser```
