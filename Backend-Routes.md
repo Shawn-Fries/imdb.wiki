@@ -15,3 +15,8 @@
         * DELETE /api/ratings/:id - delete rating
         * PUT /api/ratings/:id - edit rating
         * GET /api/ratings/:movie_id - get average rating for movie
+    * movies
+        * GET /api/movies/:movie_id - get movie
+    * showtimes
+        * GET /api/showtimes/:theater_id - get movie showtimes for theater
+    
