@@ -12,5 +12,5 @@
     * ```ReviewForm```
 * ```/movies/reviews/:reviewId```
     * ```ReviewForm```
-* ```/showtimes/:userId```
-    * ```ShowtimeUser```
+* ```/showtimes/:theaterId```
+    * ```ShowtimeTheater```
